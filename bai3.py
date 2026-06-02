@@ -43,9 +43,9 @@ def display_students(student_list):
         print("Danh sách học viên hiện đang trống.")
         return
 
-    for index, student in enumerate(student_list, start=1):
+    for i, student in enumerate(student_list, start=1):
         print(
-            f"{index}. Mã: {student['student_id']} | "
+            f"{i}. Mã: {student['student_id']} | "
             f"Tên: {student['name']} | "
             f"Toán: {student['math_score']} | "
             f"Anh: {student['english_score']}"
